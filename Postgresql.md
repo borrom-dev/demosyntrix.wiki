@@ -26,3 +26,8 @@ cd /etc/postgresql/{version}/main/postgres.conf
 scp  -r file root@api_address:
 
 ```
+
+## Restart Nginx
+```
+ sudo systemctl restart {server_name}
+```
