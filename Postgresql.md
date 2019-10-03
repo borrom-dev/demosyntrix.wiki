@@ -12,5 +12,17 @@ sudo -u postgres psql
 
 ```
 cd /etc/postgresql/{version}/main/postgres.conf
-listen_addresses = '*'
+
+=> listen_addresses = '*'
+```
+## Telnet connection test
+
+```
+```
+
+## Upload file
+
+```
+scp  -r file root@api_address:
+
 ```
