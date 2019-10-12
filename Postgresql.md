@@ -1,7 +1,13 @@
+## Create database user
+
+## Set password for user
+
 ## Login
 ```
 sudo -u postgres psql
 ```
+
+## Create database for user
 
 ## Select database
 ```
