@@ -55,4 +55,5 @@ journalctl -u {service_name} {option}
 ```
 netstat -nlt
 ```
+## Blog your droplet with firewall 
 
