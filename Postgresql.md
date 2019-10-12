@@ -6,12 +6,16 @@
 ```
 sudo -u postgres psql
 ```
-
 ## Create database for user
 
 ## Select database
 ```
 \c {database_name}
+```
+## Connect to database in localhost
+
+```
+psql -U postgres -h localhost -W
 ```
 
 ## Remote connect config
