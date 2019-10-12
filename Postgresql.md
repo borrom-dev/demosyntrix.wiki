@@ -31,3 +31,13 @@ scp  -r file root@api_address:
 ```
  sudo systemctl restart {server_name}
 ```
+or
+```
+sudo systemctl restart app.service
+```
+
+## Log service
+```
+journalctl -u {service_name} {option}
+```
+
