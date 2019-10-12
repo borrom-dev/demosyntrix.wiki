@@ -51,3 +51,8 @@ sudo systemctl restart app.service
 journalctl -u {service_name} {option}
 ```
 
+## Basic telnet command
+```
+netstat -nlt
+```
+
