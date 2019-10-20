@@ -4,7 +4,7 @@
 
 ## Login
 ```
-sudo -u postgres psql
+sudo -U postgres psql
 ```
 ## Create database for user
 
