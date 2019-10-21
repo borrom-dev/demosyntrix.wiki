@@ -8,7 +8,7 @@ User=username
 Type=simple
 
 [Service]
-ExecStart=/usr/bin/java -jar /home/linode/hello-world/build/libs/hello-world-0.0.1-SNAPSHOT.jar
+ExecStart=/usr/bin/java -jar /home/linode/hello-world/build/libs/app.jar
 Restart=always
 StandardOutput=syslog
 StandardError=syslog
